@@ -2,7 +2,7 @@
 
 ## Attendees
 
-[707](https://github.com/707), [BettyC2002](https://github.com/BettyC2002), [devimalka](https://github.com/devimalka), [LMgit91](https://github.com/LMgit91), [recklessbud](https://github.com/recklessbud), [snowbytes](https://github.com/snowbytes)
+[Beyhrand Patience](https://github.com/BettyC2002), [d3vim](https://github.com/devimalka), [LMgit91](https://github.com/LMgit91), [Nadeem S](https://github.com/707), [Nsowah Alexander](https://github.com/recklessbud), [snowbytes](https://github.com/snowbytes)
 
 ## Decisions
 
@@ -14,8 +14,8 @@
 
 - IMP! - Assign yourselves [sprint tasks](https://github.com/orgs/chingu-voyages/projects/345/views/1) as you start working on them. - Team
 - Publish DoD and Coding Standards on Wiki
-- Update stories and plan story refinement sessions with design and developers during this week - 707
-- Move docs to [github's wiki](https://github.com/chingu-voyages/V57-tier3-team-32/wiki) - 707
+- Update stories and plan story refinement sessions with design and developers during this week - Nadeem
+- Move docs to [github's wiki](https://github.com/chingu-voyages/V57-tier3-team-32/wiki) - Nadeem
 
 ## Agenda
 
