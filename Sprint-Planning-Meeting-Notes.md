@@ -61,7 +61,7 @@ Sprint 3: E1_US1, E1_US2 blocked by pending design wireframe - Betty to to share
 
 
 **Action Items**
-* Assign yourselves to todo tasks for the week [here](https://github.com/orgs/chingu-voyages/projects/345/views/1). - Team
+* IMP! - Assign yourselves to todo tasks for the week [here](https://github.com/orgs/chingu-voyages/projects/345/views/1). - Team
 * Publish DoD and Coding Standards on Wiki
-* Update stories and plan Story Prep sessions with design and developers during this week - Nadeem
+* Update stories and plan story refinement sessions with design and developers during this week - Nadeem
 * Move docs to [github's wiki](https://github.com/chingu-voyages/V57-tier3-team-32/wiki) - Nadeem
