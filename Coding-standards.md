@@ -1,5 +1,3 @@
-# Coding Standards
-
 This is a living document listing what we believe is necessary to maintain our work at an acceptable quality.
 
 - docs are updated to reflect changes
