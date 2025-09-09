@@ -29,7 +29,7 @@ This is a shared set of agreements and definitions to guide how we work together
 
 ## Definition of done
 
-- [coding standards](https://github.com/chingu-voyages/V57-tier3-team-32/wiki/Coding-standards) are respected
+- [coding standards](https://github.com/chingu-voyages/V57-tier3-team-32/wiki/Team-agreements-&-standards#coding-standards) are respected
 - tests are passing
 - deployment is successful
 - code is peer reviewed
