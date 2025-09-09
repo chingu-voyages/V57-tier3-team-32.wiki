@@ -1,4 +1,4 @@
-Every tasks must validate these criteria to be considered done:
+Every task must validate these criteria to be considered done:
 
 - [coding standards](https://github.com/chingu-voyages/V57-tier3-team-32/wiki/Coding-standards) are respected
 - tests are passing
