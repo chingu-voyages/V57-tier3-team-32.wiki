@@ -8,9 +8,12 @@
 ##### PRD Status: In Development
 
 ---
+### Vision
+
+To empower development teams to ship high-quality code with confidence by making code review a catalyst for both velocity and learning, rather than a bottleneck.
 
 ### Mission
-*Reduce PR bottlenecks and increase team velocity*
+*Reduce PR review bottlenecks and increase team velocity*
 
 **Problem Statement:**
 
