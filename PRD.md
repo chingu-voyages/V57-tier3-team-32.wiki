@@ -15,7 +15,8 @@ To empower development teams to ship high-quality code with confidence by making
 ### Mission
 *Reduce PR review bottlenecks and increase team velocity*
 
-**Problem Statement:**
+
+**Voyage Problem Statement:**
 
 *Developers need a simple way to check the status of PRs without using complex project management tools.*
 
