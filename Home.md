@@ -1,3 +1,1 @@
 Welcome to the V57-tier3-team-32 wiki!
-[
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVJJfewSU=/?embedMode=view_only_without_ui&moveToViewport=-869,962,1588,764&embedId=616666899816" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>](https://miro.com/app/live-embed/uXjVJJfewSU=/?embedMode=view_only_without_ui&moveToViewport=-869%2C962%2C1588%2C764&embedId=616666899816)
