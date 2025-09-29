@@ -1,3 +1,52 @@
+# Team Workflow
+
+### 1. Discovery & Definition
+**Product Owner leads**
+- Writes user story
+- Defines acceptance criteria
+- Prioritizes in backlog
+
+**Team Collaboration: Story Refinement discussions in Standup channel / refinement calls**
+
+### 2. Design Phase
+**Designer leads**
+- Researches user needs
+- Creates mockups
+
+**Team Collaboration: Story Refinement discussions in Standup channel / refinement calls**
+- PO validates against requirements
+- Dev checks technical feasibility
+
+### 3. Development Phase
+**Developer leads**
+- Breaks story into technical tasks
+- Writes code and tests
+- Deploys to staging environment
+
+**Team Collaboration: Sprint Planning & Daily Standups**
+
+### 4. Testing & Validation
+**All roles participate**
+- Dev conducts code review and integration testing
+- Designer verifies design implementation
+- PO performs acceptance testing against criteria
+
+**Team Collaboration: Async discussion during Sprint**
+
+
+### 5. Release & Monitor
+**All roles participate**
+- Deploy to production
+- PO monitors business metrics
+- Designer gathers user feedback
+- Dev monitors system performance
+
+**Team Collaboration: Sprint Review**
+
+
+---
+
+
 # Team agreements and standards
 
 This is a shared set of agreements and definitions to guide how we work together as a team, ensure quality, and maintain consistency.
