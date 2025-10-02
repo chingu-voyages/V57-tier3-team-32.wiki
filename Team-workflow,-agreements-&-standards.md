@@ -9,7 +9,7 @@
 ...
 
 ### Development Workflow?
-
+...
 
 ### Weekly Sprint Review & Retro
 - Demo/discuss your task progress with the team
