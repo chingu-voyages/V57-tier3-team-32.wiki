@@ -1,46 +1,17 @@
 # Team Workflow
 
-### 1. Discovery & Definition
-**Product Owner leads**
-- Writes user story
-- Defines acceptance criteria
-- Prioritizes in backlog
+### Story Development
+- Product owner builds a business case and develops user stories and acceptance critera through refinement sessions with UI/UX designer and developers.
+ - Designer develops initial concepts and explores different solutions, shares a final hi-fi mockup for developmenent handoff
+ - Developers reviews draft stories, discuss feasability through research work and defines solution(s)
 
-**Team Collaboration: Story Refinement discussions in Standup channel / refinement calls**
+### Weekly Sprint Planning 
+...
 
-### 2. Design Phase
-**Designer leads**
-- Researches user needs
-- Creates mockups
 
-**Team Collaboration: Story Refinement discussions in Standup channel / refinement calls**
-- PO validates mockup against requirements
-- Dev checks technical feasibility 
-
-### 3. Development Phase (Elaborate here on dev workflows)
-**Developer leads**
-- Breaks story into technical tasks
-- Writes code and tests
-- Deploys to staging environment
-
-**Team Collaboration: Sprint Planning & Daily Standups**
-
-### 4. Testing & Validation (Elaborate here on dev workflows)
-**All roles participate**
-- Dev conducts code review and integration testing
-- Designer verifies design implementation
-- PO reviews against acceptance critera
-
-**Team Collaboration: Async discussion during Sprint**
-
-### 5. Release & Monitor
-**All roles participate**
-- PO reviews demo
-- Designer gathers user feedback
-- Dev monitors performance
-- Deploy to production
-
-**Team Collaboration: Sprint Review**
+### Weekly Sprint Review & Retro
+- Demo/discuss your task progress with the team
+- Deploy dev branch to production.
 
 
 ---
