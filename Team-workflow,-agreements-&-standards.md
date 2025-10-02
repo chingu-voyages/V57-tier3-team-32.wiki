@@ -1,19 +1,49 @@
 # Team Workflow
 
+This workflow is here to help us collaborate without stepping on each other’s toes, reduce bugs and rework, and ensure that everyone contributes in a way that doesn't slow down the team down.
+
 ### Story Development
 - Product owner builds a business case and develops user stories and acceptance critera through refinement sessions with UI/UX designer and developers.
  - Designer develops initial concepts and explores different solutions, shares a final hi-fi mockup for developmenent handoff
  - Developers reviews draft stories, discuss feasability through research work and defines solution(s)
 
-### Weekly Sprint Planning 
-...
+### Weekly Sprint Planning
+- PO prepares user stories from a product perspective before planning.
+- Tasks
+   - Stories should be broken into dev tasks ahead of time through backlog refinement sessions.
+   - Tasks must have clear deliverables and acceptance criteria.
+   - Tasks should have corresponding design assets before they can be picked.
+   - During the meeting, we estimate tasks as we pick them from the backlog.
 
-### Development Workflow?
-...
+### Branching & Ticket Assignment
+- All work must be tracked via a ticket on the [board](https://github.com/orgs/chingu-voyages/projects/345/views/1).
+- Before starting a task, assign yourself and move it to "In Progress".
+- Branches must follow this format:
+   feat/ fix/ or chore/ + ticket ID + "_" + optional title → e.g. `feat/E1_US1_T1_frontend-pagination`    
+- Only start a task if it has clear acceptance criteria. If not, flag it.
+
+### Development & PR creation
+- Write small, focused commits tied to the task.
+- Regularly **rebase** your feature branch on `dev` to stay up to date → **Do not merge** `dev` into your branch.
+- Ensure the task is code-complete, tested locally, and passes linting/tests before opening a PR.
+- PR title = ticket ID + short description (similar to branch name).
+- PR description must include:
+  - A closing keyword linking the PR to the task
+  - A brief summary of what the PR does
+  - Any useful context or external references
+- Assign at least one reviewer.
+- Only the PR owner may merge, after all reviews and checks pass.
+
+### Code Review
+- PRs cannot be merged unless CI passes.
+- Reviewers give clear, constructive feedback based on code quality, coding standards, and our Definition of Done.
+- Authors must address all comments before re-requesting review.
+- Notify reviewers when ready for another look.
 
 ### Weekly Sprint Review & Retro
-- Demo/discuss your task progress with the team
-- Deploy dev branch to production.
+- Demo and discuss your task progress with the team
+- If PO and team agree that task is functional and meets users needs, deploy dev branch to production.
+- Share feedback on team workflow in retro. Implement discussed changes in the next sprint. 
 
 
 ---
