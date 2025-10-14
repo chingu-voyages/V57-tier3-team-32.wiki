@@ -1,3 +1,5 @@
+[Product Demo Presentation](https://docs.google.com/presentation/d/1o-s8d_6pXT90Um2pekLEJT_Wx65ITA0KBUHwzUvETxc/edit?usp=sharing)
+
 ## PRD
 
 [Chingu Requirements](https://github.com/chingu-voyages/voyage-project-pr-status)
